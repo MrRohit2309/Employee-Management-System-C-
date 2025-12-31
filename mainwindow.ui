@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1147</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Employee Management System</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="mainLayout">
+    <property name="spacing">
+     <number>10</number>
+    </property>
+    <property name="margin">
+     <number>10</number>
+    </property>
+
+    <!-- GROUP BOX : ACTION BUTTONS -->
+    <item>
+     <widget class="QGroupBox" name="groupActions">
+      <property name="title">
+       <string>Actions</string>
+      </property>
+
+      <layout class="QGridLayout" name="gridLayoutButtons">
+
+       <!-- TOP ROW (5 buttons) -->
+       <item row="0" column="0">
+        <widget class="QPushButton" name="btnAddEmployee">
+         <property name="text">
+          <string>Add Employee</string>
+         </property>
+        </widget>
+       </item>
+
+       <item row="0" column="1">
+        <widget class="QPushButton" name="btnAddDeveloper">
+         <property name="text">
+          <string>Add Developer</string>
+         </property>
+        </widget>
+       </item>
+
+       <item row="0" column="2">
+        <widget class="QPushButton" name="btnAddManager">
+         <property name="text">
+          <string>Add Manager</string>
+         </property>
+        </widget>
+       </item>
+
+       <item row="0" column="3">
+        <widget class="QPushButton" name="btnViewAll">
+         <property name="text">
+          <string>View All</string>
+         </property>
+        </widget>
+       </item>
+
+       <item row="0" column="4">
+        <widget class="QPushButton" name="btnClear">
+         <property name="text">
+          <string>Clear</string>
+         </property>
+        </widget>
+       </item>
+
+       <!-- BOTTOM ROW (5 buttons) -->
+       <item row="1" column="0">
+        <widget class="QPushButton" name="btnSearch">
+         <property name="text">
+          <string>Search</string>
+         </property>
+        </widget>
+       </item>
+
+       <item row="1" column="1">
+        <widget class="QPushButton" name="btnUpdate">
+         <property name="text">
+          <string>Update</string>
+         </property>
+        </widget>
+       </item>
+
+       <item row="1" column="2">
+        <widget class="QPushButton" name="btnDelete">
+         <property name="text">
+          <string>Delete</string>
+         </property>
+        </widget>
+       </item>
+
+       <item row="1" column="3">
+        <widget class="QPushButton" name="btnChangePost">
+         <property name="text">
+          <string>Change Post</string>
+         </property>
+        </widget>
+       </item>
+
+       <item row="1" column="4">
+        <widget class="QPushButton" name="btnSave">
+         <property name="text">
+          <string>Save CSV</string>
+         </property>
+        </widget>
+       </item>
+
+      </layout>
+     </widget>
+    </item>
+
+    <!-- TABLE WIDGET -->
+    <item>
+     <widget class="QTableWidget" name="tableWidget">
+      <property name="alternatingRowColors">
+       <bool>true</bool>
+      </property>
+      <property name="selectionMode">
+       <enum>QAbstractItemView::SingleSelection</enum>
+      </property>
+      <property name="selectionBehavior">
+       <enum>QAbstractItemView::SelectRows</enum>
+      </property>
+      <property name="showGrid">
+       <bool>true</bool>
+      </property>
+      <property name="gridStyle">
+       <enum>Qt::SolidLine</enum>
+      </property>
+      <property name="rowCount">
+       <number>0</number>
+      </property>
+      <property name="columnCount">
+       <number>4</number>
+      </property>
+
+      <!-- COLUMN HEADERS -->
+      <property name="horizontalHeaderLabels">
+       <stringlist>
+        <string>ID</string>
+        <string>Name</string>
+        <string>Post</string>
+        <string>Salary</string>
+       </stringlist>
+      </property>
+
+      <column/>
+      <column/>
+      <column/>
+      <column/>
+     </widget>
+    </item>
+
+   </layout>
+  </widget>
+ </widget>
+
+ <resources/>
+ <connections/>
+</ui>
